@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Events — Neighbourly</title>
+  <meta name="description" content="List of community events — filter, sort, search, and manage events." />
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1 class="site-title">Neighbourly</h1>
+      </div>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul id="nav-list" class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="submit.html" class="nav-link">Submit</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="featured" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured events</h2>
+
+      <div class="cards" id="featured-cards">
+        <article class="card">
+          <img src="assets/images/event1.jpeg" alt="Community garden" />
+          <div class="card-body">
+            <h4>Community Garden Day</h4>
+            <p class="muted">Sat • Oct 11 • 09:00</p>
+            <p class="card-desc">Help plant flowers and meet neighbours. Bring tools if you can.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/event2.jpeg" alt="Book swap" />
+          <div class="card-body">
+            <h4>Mini Book Swap</h4>
+            <p class="muted">Sun • Oct 12 • 14:00</p>
+            <p class="card-desc">Bring 1–3 books to swap. Tea and biscuits provided.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/event3.jpeg" alt="Street art walk" />
+          <div class="card-body">
+            <h4>Street Art Walk</h4>
+            <p class="muted">Tue • Oct 14 • 17:30</p>
+            <p class="card-desc">Guided walk to see new murals and meet local artists.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/event4.jpeg" alt="Neighborhood fun run" />
+          <div class="card-body">
+            <h4>Neighbourhood Fun Run</h4>
+            <p class="muted">Sat • Oct 18 • 08:00</p>
+            <p class="card-desc">5K community run — all ages welcome. Register on the day.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/event5.jpeg" alt="Coding workshop" />
+          <div class="card-body">
+            <h4>Beginner Coding Workshop</h4>
+            <p class="muted">Mon • Oct 20 • 18:00</p>
+            <p class="card-desc">Free intro to HTML &amp; CSS for beginners. Laptops encouraged.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/event6.jpeg" alt="Coffee and conversation" />
+          <div class="card-body">
+            <h4>Coffee &amp; Conversation</h4>
+            <p class="muted">Sat • Oct 25 • 10:30</p>
+            <p class="card-desc">Casual meet-up at the community centre — new neighbours welcome.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Event controls">
+      <div class="control-row">
+        <label for="search" class="visually-hidden">Search events</label>
+        <input id="search" type="search" placeholder="Search title or description" aria-label="Search events" />
+
+        <label for="category">Category</label>
+        <select id="category" aria-label="Filter by category">
+          <option value="all">All</option>
+          <option value="community">Community</option>
+          <option value="education">Education</option>
+          <option value="arts">Arts</option>
+          <option value="sports">Sports</option>
+        </select>
+
+        <label for="sort">Sort</label>
+        <select id="sort" aria-label="Sort events">
+          <option value="date-asc">Date ↑</option>
+          <option value="date-desc">Date ↓</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="events-list" aria-labelledby="events-heading">
+      <h2 id="events-heading">Upcoming events</h2>
+      <div id="events-container" aria-live="polite"></div>
+      <p id="no-results" class="muted" hidden>No events match your search.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Rehan Basnet</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>

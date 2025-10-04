@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Submit event — Neighbourly</title>
+  <meta name="description" content="Submit a community event." />
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1 class="site-title">Neighbourly</h1>
+      </div>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul id="nav-list" class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="submit.html" class="nav-link">Submit</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h2>Submit an event</h2>
+    <form id="event-form" novalidate>
+      <div class="form-row">
+        <label for="title">Event title *</label>
+        <input id="title" name="title" required />
+        <span class="error" id="error-title" aria-live="polite"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="date">Date *</label>
+        <input id="date" name="date" type="date" required />
+        <span class="error" id="error-date" aria-live="polite"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="time">Time</label>
+        <input id="time" name="time" type="time" />
+      </div>
+
+      <div class="form-row">
+        <label for="category">Category *</label>
+        <select id="category" name="category" required>
+          <option value="">Choose...</option>
+          <option value="community">Community</option>
+          <option value="education">Education</option>
+          <option value="arts">Arts</option>
+          <option value="sports">Sports</option>
+        </select>
+        <span class="error" id="error-category" aria-live="polite"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="location">Location *</label>
+        <input id="location" name="location" required />
+        <span class="error" id="error-location" aria-live="polite"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="image">Image URL (optional)</label>
+        <input id="image" name="image" placeholder="https://example.com/image.jpg" />
+      </div>
+
+      <div class="form-row">
+        <label for="description">Short description *</label>
+        <textarea id="description" name="description" rows="4" required></textarea>
+        <span class="error" id="error-description" aria-live="polite"></span>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn">Submit event</button>
+        <a class="btn btn-ghost" href="events.html">View events</a>
+      </div>
+
+      <div id="form-success" class="success" role="status" aria-live="polite" hidden>
+        Event added! <a href="events.html">See it in the list</a>.
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Rehan Basnet</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>
+
